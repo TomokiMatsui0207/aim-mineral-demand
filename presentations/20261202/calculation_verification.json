@@ -1,0 +1,21 @@
+{
+  "annual_rows": 6480,
+  "cumulative_rows": 160,
+  "minerals": 40,
+  "old_rate_backtest_passed": true,
+  "baseline_primary_supply_preserved": true,
+  "material_balance_passed": true,
+  "recycling_bank_balance_passed": true,
+  "Ti_V_selected": {
+    "Ti": 0.1,
+    "V": 0.0
+  },
+  "initial_draw2020_total_t": 0.0,
+  "sources_sha256": {
+    "/workspace/Sc_C_revision_20261125/annual40_revised.csv.gz": "62eabee968670ad54f674709a23e0c86898994fbdbaa56bf8ae114b569e29b37",
+    "/workspace/Sc_C_revision_20261125/sectors40_revised.csv.gz": "e1d6c09a792ffaadff4a549900367e6257957a5f43661af1d54b4cf8e2ec2cf8",
+    "/workspace/recycling_Ti10_V0_20261126/recalculate.py": "385ac70a28690f452ced7b85fd311312d9a54a4e6a9b7d45338efd7f3d019dc3"
+  },
+  "other38_unchanged_vs_rounded_run": true,
+  "figures": 4
+}

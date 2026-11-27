@@ -1,0 +1,51 @@
+[
+  {
+    "slide": 14,
+    "file": "presentations/20261202/figures/slide_14.png",
+    "source": "time_comparison_Reserve.png",
+    "sha256": "afcf225846752b85b837b04f152cc02e99275ebd0ca125bd403cc89b76f493e0",
+    "status": "updated_to_20261126_Ti10_V0"
+  },
+  {
+    "slide": 15,
+    "file": "presentations/20261202/figures/slide_15.png",
+    "source": "time_comparison_Resource.png",
+    "sha256": "72a3a33d1fbeb6dfd714c39a3a7aacaab91c2574a97a4b8dab3c8240aaa53fdf",
+    "status": "updated_to_20261126_Ti10_V0"
+  },
+  {
+    "slide": 16,
+    "file": "presentations/20261202/figures/slide_16.png",
+    "source": "sector_drivers.png",
+    "sha256": "36ede51720b18d84dd0cba18a7ebb8b6f5c1f1e1fe956d04c762a6b3dbbf319f",
+    "status": "updated_to_20261126_Ti10_V0"
+  },
+  {
+    "slide": 22,
+    "file": "presentations/20261202/figures/slide_22.png",
+    "source": "2050_Ti10_V0_Ag-Mn.png",
+    "sha256": "6db00e7695db6bafca0ad822687203febedabc9778e800a3fe3a0bd5c96d5ddf",
+    "status": "updated_to_20261126_Ti10_V0"
+  },
+  {
+    "slide": 23,
+    "file": "presentations/20261202/figures/slide_23.png",
+    "source": "2050_Ti10_V0_Mo-Zr.png",
+    "sha256": "b2384d99759437b2c8abd7c0aa2ff20bb2170821e7840958e019376556e0c895",
+    "status": "updated_to_20261126_Ti10_V0"
+  },
+  {
+    "slide": 24,
+    "file": "presentations/20261202/figures/slide_24.png",
+    "source": "2100_Ti10_V0_Ag-Mn.png",
+    "sha256": "970d42a9b0e0ea84f42d0e3538788bfaccd5f615877a7b7e013e6d485b611f3f",
+    "status": "updated_to_20261126_Ti10_V0"
+  },
+  {
+    "slide": 25,
+    "file": "presentations/20261202/figures/slide_25.png",
+    "source": "2100_Ti10_V0_Mo-Zr.png",
+    "sha256": "34df8351ce949e850621aa6251e59979242d48c4474aec3cb8fef8aaecfe15eb",
+    "status": "updated_to_20261126_Ti10_V0"
+  }
+]

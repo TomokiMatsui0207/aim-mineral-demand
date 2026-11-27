@@ -48,3 +48,9 @@ venv/
 /analysis/latest/**/*.txt
 /analysis/latest/**/*.md
 /analysis/latest/**/*.docx
+
+# Deliberately published seminar aggregates and figures (no native model exports)
+!/presentations/20261202/data/comparison40_data.csv
+!/presentations/20261202/figures/*.png
+!/presentations/20261202/figures/*.jpeg
+!/presentations/20261202/figures/*.jpg
